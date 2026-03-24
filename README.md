@@ -323,6 +323,7 @@ If you want to contribute to this list (please do), send me a pull request.
   - [TensorFlow Lite](https://github.com/margaretmz/awesome-tflite)
 - [PyTorch](https://github.com/bharathgs/Awesome-pytorch-list)
   - [PyTorch From Zero To- One](https://github.com/amusi/PyTorch-From-Zero-To-One)
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 - [Keras](https://github.com/fchollet/keras-resources)
 - [MXNet](https://github.com/chinakook/Awesome-MXNet)
 - [Caffe](https://github.com/MichaelXin/Awesome-Caffe)
