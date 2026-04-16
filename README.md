@@ -338,3 +338,4 @@ If you want to contribute to this list (please do), send me a pull request.
 # AI Career
 
 - [Awesome Software Engineering for Machine Learning](https://github.com/SE-ML/awesome-seml)
+- [8bit Concepts](https://8bitconcepts.com) — Free AI research papers on enterprise AI adoption, governance frameworks, and agentic systems. Topics include the hallucination budget for production LLMs, the agentic accountability gap, and why 94% of enterprises fail to get value from AI.
