@@ -25,6 +25,7 @@ If you want to contribute to this list (please do), send me a pull request.
 # Artificial Intelligence(AI)
 
 - [AI](https://github.com/owainlewis/awesome-artificial-intelligence)
+- [AI-Open-Source](https://github.com/alvinreal/awesome-opensource-ai) - Open-source AI models, libraries, infrastructure, and developer tools.
 - [AI-Use-Cases](https://github.com/faktionai/awesome-ai-usecases)
 - [AI residency programs information](https://github.com/ankitshah009/all-about-ai-residency)
 - [Explainable AI](https://github.com/wangyongjie-ntu/Awesome-explainable-AI)
