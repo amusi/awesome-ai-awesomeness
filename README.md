@@ -338,3 +338,4 @@ If you want to contribute to this list (please do), send me a pull request.
 # AI Career
 
 - [Awesome Software Engineering for Machine Learning](https://github.com/SE-ML/awesome-seml)
+- [ContinueWith](https://continuewith.ai) - Let visitors continue any website page inside ChatGPT, Claude, Gemini, Grok, Perplexity, Mistral, and other AI assistants in one click.
