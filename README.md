@@ -338,3 +338,4 @@ If you want to contribute to this list (please do), send me a pull request.
 # AI Career
 
 - [Awesome Software Engineering for Machine Learning](https://github.com/SE-ML/awesome-seml)
+- [MagicKit](https://kaketiti.github.io) - Free AI tools collection - 66+ tools, zero registration, zero API key required
