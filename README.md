@@ -284,6 +284,7 @@ If you want to contribute to this list (please do), send me a pull request.
 - [NeRF](https://github.com/yenchenlin/awesome-NeRF)
 - [Domain Adaptation](https://github.com/zhaoxin94/awsome-domain-adaptation)
 - [Robotics](https://github.com/kiloreux/awesome-robotics)
+- [Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Recommender Systems](https://github.com/robi56/Deep-Learning-for-Recommendation-Systems)
 - Autonomous Vehicles
      - [Autonomous Vehicles](https://github.com/takeitallsource/awesome-autonomous-vehicles)
